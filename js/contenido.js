@@ -18,13 +18,13 @@ window.INSTAFOLIO = {
   perfil: {
     usuario: 'natashaseixas',
     nombre: 'Natasha Seixas',
-    cargo: 'Content Manager y Copywriter',
+    cargo: 'Copywriter y Content Manager',
     foto: 'images/img_001.jpg',
     bio: 'Estrategia, guiones, edición y curaduría de contenido para marcas en 5 países.',
     ubicacion: 'Guayaquil, Ecuador',
     indicadores: {
       marcas: 'auto',        // 'auto' = cuenta las marcas del feed; o escribe un número
-      anios: '3+'            // años de experiencia
+      anios: '4+'            // años de experiencia
     },
     cv: '',                  // ruta de tu CV, por ejemplo 'cv/natasha-seixas-cv.pdf'
     correo: 'natashaseixas25@gmail.com',
