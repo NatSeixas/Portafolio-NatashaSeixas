@@ -839,7 +839,7 @@
       {
         tipo: 'Presentación',
         titulo: 'Presentación de programas y reportajes',
-        portada: '',
+        portada: 'images/ev_presentacion.jpg',
         url: 'https://www.youtube.com/watch?v=u59GSxWWzH0',
         descripcion: 'Presentación de programas y reportajes.',
         enlace: { texto: 'Más presentaciones', url: 'https://bit.ly/3WukeoK' }
@@ -932,7 +932,7 @@
       {
         tipo: 'Artículo',
         titulo: 'Nuevas técnicas agrícolas en feria maicera',
-        portada: '',
+        portada: 'images/vz_maiz.jpg',
         descripcion: 'Artículo para vistazo.com.',
         enlace: {
           texto: 'Leer el artículo',
@@ -942,7 +942,7 @@
       {
         tipo: 'Artículo',
         titulo: 'Empresas apuestan por energía sostenible',
-        portada: '',
+        portada: 'images/vz_energia.jpg',
         descripcion: 'Artículo para vistazo.com.',
         enlace: {
           texto: 'Leer el artículo',
@@ -952,7 +952,7 @@
       {
         tipo: 'Artículo',
         titulo: 'Guayaquil vivirá congreso de experiencias tecnológicas',
-        portada: '',
+        portada: 'images/vz_innovat.jpg',
         descripcion: 'Artículo para vistazo.com.',
         enlace: {
           texto: 'Leer el artículo',

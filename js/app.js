@@ -714,7 +714,7 @@
 
     function cardHTML(p, i) {
       const src = projCover(p);
-      return `<button class="card" data-i="${i}" style="${brandVars(item.color)}" aria-label="${esc(p.tipo)}: ${esc(p.titulo)}${flag(p) ? `, ${paisNombre(p)}` : ''}">
+      return `<button class="card${src && /^art[ií]culo/i.test(p.tipo) ? ' con-titulo' : ''}" data-i="${i}" style="${brandVars(item.color)}" aria-label="${esc(p.tipo)}: ${esc(p.titulo)}${flag(p) ? `, ${paisNombre(p)}` : ''}">
         ${src ? `<img src="${esc(src)}" alt="" loading="lazy" decoding="async" draggable="false">` : p.transcripcion ? `<span class="card-script">${esc(String(p.transcripcion).replace(/^#.*$/m, '').replace(/\s+/g, ' ').trim().slice(0, 170))}…</span>` : `<span class="card-ph">${icon(typeIcon(p.tipo))}<b>${t(p.titulo)}</b></span>`}
         <span class="card-type"${flag(p) ? ` title="${paisNombre(p)}"` : ''}>${icon(typeIcon(p.tipo))}${t(p.tipo)}${flag(p)}</span>
         <span class="card-title">${t(p.titulo)}</span>
