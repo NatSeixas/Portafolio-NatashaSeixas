@@ -891,6 +891,7 @@
           <button data-case-close aria-label="Cerrar caso completo">${icon('cerrar')}</button></header>
         <div class="case-body">
           ${sec('La marca', para(listo(it.descripcion)))}
+          ${sec('Mi cargo', listo(it.cargo) ? `<p><b>${t(it.cargo)}</b>${listo(it.periodo) ? `<br>${t(it.periodo)}` : ''}</p>` : '')}
           ${sec('Mi participación', ul(it.participacion))}
           ${sec('Especialidades', (it.especialidades || []).length ? `<div class="chips">${tags(it.especialidades)}</div>` : '')}
           ${sec('Herramientas', (it.herramientas || []).some(listo) ? `<div class="chips">${tags(it.herramientas.filter(listo))}</div>` : '')}
