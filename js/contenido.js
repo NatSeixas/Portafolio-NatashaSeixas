@@ -19,7 +19,7 @@ window.INSTAFOLIO = {
     usuario: 'natashaseixas',
     nombre: 'Natasha Seixas',
     cargo: 'Copywriter y Content Manager',
-    foto: 'images/img_001.jpg',
+    foto: 'images/perfil.jpg',
     bio: 'Estrategia, guiones, edición y curaduría de contenido para marcas en 5 países.',
     ubicacion: 'Guayaquil, Ecuador',
     indicadores: {
@@ -53,7 +53,7 @@ window.INSTAFOLIO = {
      Cualquier diapositiva acepta: duracion: segundos  */
   historias: [
     {
-      id: 'sobre-mi', titulo: 'Sobre mí', portada: 'images/img_001.jpg',
+      id: 'sobre-mi', titulo: 'Sobre mí', portada: 'images/perfil.jpg',
       diapositivas: [
         { tipo: 'subtitulos', src: 'images/img_001.jpg', duracion: 9, frases: [
           'Hola, soy *Natasha*',
