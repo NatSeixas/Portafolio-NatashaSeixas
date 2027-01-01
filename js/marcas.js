@@ -814,10 +814,10 @@
     nombre: 'Ecuavisa',
     logo: 'images/logos/ecuavisa.png',
     color: '#022BD1',
-    categoria: 'Periodismo y presentación',
-    especialidades: ['Reportería', 'Redacción', 'SEO', 'Presentación'],
+    categoria: 'Periodismo',
+    especialidades: ['Reportería', 'Redacción', 'SEO'],
     portada: '',
-    resumen: 'Artículos de economía, televisión e internacional para ecuavisa.com, y presentación de programas y reportajes.',
+    resumen: 'Artículos de economía, televisión e internacional para ecuavisa.com.',
     descripcion: 'Canal de televisión abierta de Ecuador que nació en Guayaquil y transmite desde 1967. También publica noticias en ecuavisa.com.',
     contexto: '[Contexto: tu rol en Ecuavisa]',
     reto: '[Reto]',
@@ -827,23 +827,14 @@
       'Redacción de artículos para ecuavisa.com en las áreas de entretenimiento, estilo y noticias.',
       'Optimización SEO para mejorar la visibilidad y el alcance de los contenidos.',
       'Investigación y selección de temas de actualidad y en tendencia.',
-      'Adaptación de contenido periodístico para redes sociales, ajustando formato, tono y lenguaje a cada plataforma.',
-      'Presentación de programas y reportajes.'
+      'Adaptación de contenido periodístico para redes sociales, ajustando formato, tono y lenguaje a cada plataforma.'
     ],
     proceso: '[Proceso]',
     solucion: '[Aprendizajes o logros]',
     resultados: [],
     herramientas: ['[Herramientas]'],
-    enlaces: [{ texto: 'Más presentaciones', url: 'https://bit.ly/3WukeoK' }],
+    enlaces: [],
     proyectos: [
-      {
-        tipo: 'Presentación',
-        titulo: 'Presentación de programas y reportajes',
-        portada: 'images/ev_presentacion.jpg',
-        url: 'https://www.youtube.com/watch?v=u59GSxWWzH0',
-        descripcion: 'Presentación de programas y reportajes.',
-        enlace: { texto: 'Más presentaciones', url: 'https://bit.ly/3WukeoK' }
-      },
       {
         tipo: 'Artículo',
         titulo: 'Empleadores con deudas al IESS tendrán hasta 6 años para pagar',
