@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Natasha Seixas en Instafolio</title>
+<meta name="description" content="Portafolio de Natasha Seixas, Content Manager y Copywriter: estrategia, guiones, edición y curaduría de contenido.">
+<link rel="stylesheet" href="css/instafolio.css?v=31">
+<script>
+  // Aplica el modo claro u oscuro guardado antes de pintar la página
+  try { var t = localStorage.getItem('if-theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+</head>
+<body class="locked">
+
+<!-- ============ 1. INTRO: NOTIFICACIÓN ============ -->
+<div class="intro" id="intro">
+  <canvas class="bg" id="bg" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="lock" aria-hidden="true">
+    <div class="date" id="date"></div>
+    <div class="clock" id="clock"></div>
+  </div>
+  <button class="notif" id="notif" aria-label="Abrir el portafolio de Natasha Seixas">
+    <span class="app-icon" aria-hidden="true">
+      <svg viewBox="0 0 30 30" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"><path d="M4 9.5a2 2 0 0 1 2-2h5.2l2.3 2.6H24a2 2 0 0 1 2 2V22a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M12.6 13.6v6.2l5.2-3.1z" fill="#fff" stroke-width="1.6"/></svg>
+    </span>
+    <span class="n-body">
+      <span class="n-row"><span class="n-app">Instafolio</span><span class="n-time">ahora</span></span>
+      <span class="n-title">Natasha Seixas</span>
+      <span class="n-msg">Ha compartido su portafolio contigo.</span>
+    </span>
+  </button>
+  <p class="hint" id="hint">Toca la notificación para abrirla</p>
+</div>
+
+<!-- ============ 2. APP ============ -->
+<div class="app" id="app">
+  <header class="topbar">
+    <a class="logo" href="#" data-nav="perfil"><span class="mark"><span data-icon="folder"></span></span><span class="word">Instafolio</span></a>
+    <button class="nav-btn theme" data-theme-toggle aria-label="Cambiar entre modo claro y oscuro"><span data-icon="luna"></span></button>
+  </header>
+
+  <aside class="side" aria-label="Navegación principal">
+    <a class="logo" href="#" data-nav="perfil"><span class="mark"><span data-icon="folder"></span></span><span class="word">Instafolio</span></a>
+    <ul class="nav">
+      <li><button class="nav-btn" data-nav="perfil" aria-current="true"><span data-icon="perfil"></span><span class="lbl">Mi perfil</span></button></li>
+      <li><button class="nav-btn" data-nav="marcas"><span data-icon="marcas"></span><span class="lbl">Marcas</span></button></li>
+      <li><button class="nav-btn" data-nav="edicion"><span data-icon="tijera"></span><span class="lbl">Edición</span></button></li>
+      <li><button class="nav-btn" data-nav="cv"><span data-icon="cv"></span><span class="lbl">Currículum</span></button></li>
+      <li><button class="nav-btn" data-nav="contacto"><span data-icon="avion"></span><span class="lbl">Contacto</span></button></li>
+    </ul>
+    <div class="spacer"></div>
+    <button class="nav-btn theme" data-theme-toggle><span data-icon="luna"></span><span class="lbl">Modo oscuro</span></button>
+  </aside>
+
+  <main class="main" id="main">
+    <div class="wrap">
+      <section class="profile" id="profile" aria-label="Perfil"></section>
+      <nav class="highlights" id="highlights" aria-label="Historias destacadas"></nav>
+      <div class="tabs" role="tablist" aria-label="Categorías del portafolio" id="tabs">
+        <button class="tab" role="tab" id="tab-marcas" data-tab="marcas" aria-controls="feed"><span data-icon="marcas"></span><span class="lbl">Marcas</span></button>
+        <button class="tab" role="tab" id="tab-edicion" data-tab="edicion" aria-controls="feed"><span data-icon="tijera"></span><span class="lbl">Edición</span></button>
+        <span class="tab-bar" id="tab-bar" aria-hidden="true"></span>
+      </div>
+      <p class="tab-intro" id="tab-intro"></p>
+      <div class="feed" id="feed" role="tabpanel"></div>
+    </div>
+  </main>
+</div>
+
+<!-- ============ 3. UNIVERSO DE MARCA (arco de proyectos) ============ -->
+<div class="uv" id="uv" hidden role="dialog" aria-modal="true" aria-labelledby="uv-title"></div>
+
+<!-- ============ 4. DETALLE DE PROYECTO ============ -->
+<div class="pv" id="pv" hidden role="dialog" aria-modal="true" aria-labelledby="pv-title">
+  <div class="pv-back" data-close></div>
+  <button class="pv-side prev" id="pv-prev" aria-label="Proyecto anterior"><span data-icon="izq"></span></button>
+  <article class="pv-panel" id="pv-panel"></article>
+  <button class="pv-side next" id="pv-next" aria-label="Proyecto siguiente"><span data-icon="der"></span></button>
+</div>
+
+<!-- ============ 5. VISOR DE HISTORIAS ============ -->
+<div class="sv" id="sv" hidden role="dialog" aria-modal="true" aria-label="Historias destacadas">
+  <button class="sv-arrow l" id="sv-l" aria-label="Historia anterior"><span data-icon="izq"></span></button>
+  <div class="stage" id="stage"></div>
+  <button class="sv-arrow r" id="sv-r" aria-label="Historia siguiente"><span data-icon="der"></span></button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/contenido.js?v=21"></script>
+<script src="js/marcas.js?v=29"></script>
+<script src="js/app.js?v=36"></script>
+</body>
+</html>
