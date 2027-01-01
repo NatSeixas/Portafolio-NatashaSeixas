@@ -506,6 +506,7 @@
       whatsapp: (p, b) => `<div class="cn cn-wa" tabindex="0"><header>${mono(b)}<b>${esc(b.nombre)}</b></header><div>${p.piezas.map((s, k) => `<figure>${pieza(p, s, k)}</figure>`).join('')}</div></div>`,
       inapp: (p, b) => `<div class="cn cn-app" tabindex="0"><div class="cel"><header>${b.logo ? `<img src="${esc(b.logo)}" alt="${esc(b.nombre)}">` : esc(b.nombre)}</header>${p.piezas.map((s, k) => pieza(p, s, k)).join('')}${'<i></i>'.repeat(6)}</div></div>`,
       mailing: p => `<div class="cn cn-mail" tabindex="0">${p.piezas.map((s, k) => pieza(p, s, k)).join('')}</div>`,
+      articulo: p => `<div class="cn cn-art" tabindex="0">${p.piezas.map((s, k) => pieza(p, s, k)).join('')}</div>`,
       rollup: p => `<div class="cn cn-roll"><div>${pieza(p, p.piezas[0], 0)}</div></div>`
     };
 
@@ -514,7 +515,7 @@
       const c = $('.cn', el); if (!c) return;
       const b = document.createElement('button');
       b.className = 'cn-baja'; b.hidden = true;
-      b.innerHTML = `<span>${p.canal === 'mailing' ? 'Desliza para ver el correo completo' : 'Desliza para ver más'}${icon('der')}</span>`;
+      b.innerHTML = `<span>${{ mailing: 'Desliza para ver el correo completo', articulo: 'Desliza para leer el artículo' }[p.canal] || 'Desliza para ver más'}${icon('der')}</span>`;
       c.append(b);
       const ver = () => { b.hidden = c.scrollHeight - c.clientHeight < 60; };
       ver(); $$('img', c).forEach(i => i.addEventListener('load', ver));

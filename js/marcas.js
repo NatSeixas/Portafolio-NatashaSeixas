@@ -847,7 +847,9 @@
       {
         tipo: 'Artículo',
         titulo: 'Empleadores con deudas al IESS tendrán hasta 6 años para pagar',
-        portada: '',
+        portada: 'images/ev_p_iess.jpg',
+        canal: 'articulo',
+        piezas: ['images/ev_iess.jpg'],
         descripcion: 'Artículo de economía para ecuavisa.com.',
         enlace: {
           texto: 'Leer el artículo',
@@ -857,7 +859,9 @@
       {
         tipo: 'Artículo',
         titulo: 'El curioso reencuentro de Jennifer Aniston y David Schwimmer',
-        portada: '',
+        portada: 'images/ev_p_aniston.jpg',
+        canal: 'articulo',
+        piezas: ['images/ev_aniston.jpg'],
         descripcion: 'Artículo de televisión para ecuavisa.com.',
         enlace: {
           texto: 'Leer el artículo',
@@ -867,7 +871,9 @@
       {
         tipo: 'Artículo',
         titulo: 'AstraZeneca admitió que su vacuna puede provocar efectos secundarios',
-        portada: '',
+        portada: 'images/ev_p_astrazeneca.jpg',
+        canal: 'articulo',
+        piezas: ['images/ev_astrazeneca.jpg'],
         descripcion: 'Artículo internacional para ecuavisa.com.',
         enlace: {
           texto: 'Leer el artículo',

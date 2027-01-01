@@ -322,6 +322,7 @@ a { color: inherit; }
 .cel > i { aspect-ratio: 1; border-radius: 14px; background: #EEF1EC; }
 .cn-mail { background: #141d30; }
 .cn-mail img { max-width: 520px; margin: 0 auto; }
+.cn-art { background: #fff; }
 .cn-roll { display: grid; grid-template: 100% / 100%; place-items: center; overflow: hidden; background: linear-gradient(#E7E8EA 0 80%, #D3D5D9 84%); }
 .cn-roll > div { position: relative; height: 84%; aspect-ratio: 2 / 5; box-shadow: 0 14px 34px rgba(20,25,40,.28); }
 .cn-roll > div::before, .cn-roll > div::after { content: ''; position: absolute; border-radius: 4px; }
